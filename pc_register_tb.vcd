@@ -1,0 +1,49 @@
+$date
+	Fri Mar 20 10:20:37 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module pc_register_tb $end
+$var wire 32 ! PC [31:0] $end
+$var reg 32 " PCNext [31:0] $end
+$var reg 1 # clk $end
+$var reg 1 $ reset $end
+$scope module dut $end
+$var wire 32 % PCNext [31:0] $end
+$var wire 1 # clk $end
+$var wire 1 $ reset $end
+$var reg 32 & PC [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx &
+b10000 %
+1$
+0#
+b10000 "
+bx !
+$end
+#5
+b0 !
+b0 &
+1#
+#10
+0#
+b100000 "
+b100000 %
+0$
+#15
+b100000 !
+b100000 &
+1#
+#20
+0#
